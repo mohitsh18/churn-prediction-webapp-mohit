@@ -2,10 +2,6 @@
 
 An end-to-end machine learning project that predicts customer churn and presents business insights through a multi-page Streamlit application.
 
-## Live Demo
-
-[Open Streamlit App](https://churn-prediction-webapp-gjcx3jqthea2zauf7vznfw.streamlit.app/)
-
 ## Why This Project
 
 Customer churn directly impacts recurring revenue. This app helps teams:
