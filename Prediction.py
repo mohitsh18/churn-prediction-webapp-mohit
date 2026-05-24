@@ -135,4 +135,4 @@ chart_data = pd.DataFrame({
 st.bar_chart(chart_data.set_index("Feature"))
 
 st.markdown("---")
-st.caption("Developed by KHUSHI TOMAR | Machine Learning Project")
+st.caption("Developed by mohitsh18 | Machine Learning Project")
